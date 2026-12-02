@@ -1,0 +1,1 @@
+public record BioData(String name, int age, String city){}
